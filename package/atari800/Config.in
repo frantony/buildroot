@@ -1,0 +1,7 @@
+config BR2_PACKAGE_ATARI800
+	bool "atari800"
+	# Only tested on these architectures
+	depends on BR2_i386
+
+comment "atari800 needs X11"
+	depends on BR2_PACKAGE_XORG7

@@ -2346,6 +2346,7 @@ endmenu
 
 menu "Miscellaneous"
 	source "package/aespipe/Config.in"
+	source "package/atari800/Config.in"
 	source "package/bc/Config.in"
 	source "package/bitcoin/Config.in"
 	source "package/clamav/Config.in"
